@@ -1150,7 +1150,8 @@ def review_view(matchday: int, data_dir: Any = None) -> dict[str, Any]:
             "note": "Not every match of this matchday is finished in the latest fixtures.",
         }
     folder = data_dir / "players"
-    before_files = [p for p in folder.glob("ffscout-*.txt") if _file_date(p) < first]
+    # A file saved on the first day counts as before: snapshots are taken before kick-off.
+    before_files = [p for p in folder.glob("ffscout-*.txt") if _file_date(p) <= first]
     after_files = [p for p in folder.glob("ffscout-ucl-*.txt") if _file_date(p) > last]
     if not before_files or not after_files:
         return {

@@ -1,0 +1,306 @@
+# Source: fantasyfootballscout.co.uk/ucl/stats?data=ucl (Champions League view), read 2026-12-08
+# around 13:40 UTC, before the Matchday 6 deadline, via Patrick's Claude desktop browser.
+# Public columns only: name;position;price;UCL fantasy points (season);apps;minutes;goals;assists.
+# Pool players only. Clubs that played qualifying rounds include those games in apps and minutes.
+@AEK Athens
+A. Brignoli;GK;3.9;10;4;360;0;0
+F. Bem Relvas Vito Oliveira;DEF;4.5;16;7;630;0;1
+H. Moukoudi;DEF;4.4;14;7;630;0;0
+L. Jović;FWD;6.5;12;7;549;1;1
+R. Marin;MID;5.5;18;7;515;2;0
+S. Pilios;DEF;4.8;30;7;630;2;1
+@Arsenal
+B. Saka;MID;8.4;13;3;108;1;1
+D. Raya Martin;GK;6.0;19;4;360;0;0
+D. Rice;MID;7.5;24;5;450;1;0
+E. Konsa Ngoyo;DEF;4.7;25;5;422;0;0
+G. dos Santos Magalhães;DEF;6.0;23;5;450;0;0
+K. Havertz;FWD;7.9;6;3;110;0;1
+M. Ødegaard;MID;7.1;20;5;302;1;1
+R. Calafiori;DEF;4.5;3;1;90;0;0
+@Aston Villa
+B. Kamara;MID;5.0;16;4;313;0;1
+I. Maatsen;DEF;4.3;6;3;270;0;0
+J. McGinn;MID;6.7;24;5;421;1;0
+M. Cash;DEF;4.4;9;4;200;0;0
+N. Jackson;FWD;7.3;22;5;396;3;0
+V. Nilsson Lindelöf;DEF;4.5;19;5;450;0;0
+Z. Suzuki;GK;4.0;17;5;450;0;0
+@Atlético de Madrid
+A. Grimaldo García;DEF;5.5;27;5;391;0;1
+A. Lookman;MID;7.0;12;4;125;1;1
+A. Rodríguez;MID;5.6;16;5;317;0;1
+C. Romero;DEF;5.0;12;2;167;0;0
+D. Hancko;DEF;4.5;24;5;450;0;0
+G. Simeone;MID;6.5;11;5;388;0;0
+K. Lee;MID;5.4;6;4;208;0;0
+M. Llorente Moreno;MID;6.7;25;5;450;1;0
+M. Pubill Pagès;DEF;3.9;8;4;300;0;0
+Pablo Barrios Rivas;MID;5.1;19;5;335;1;0
+@Bodø / Glimt
+H. Evjen;MID;4.5;0;0;0;0;0
+J. Maurstad Gundersen;DEF;4.0;18;6;397;0;0
+O. Brynhildsen;FWD;4.7;6;9;320;0;0
+@Borussia Dortmund
+D. Svensson;DEF;4.5;11;5;437;0;0
+F. Nmecha;MID;6.5;15;5;341;0;1
+G. Kobel;GK;5.0;13;5;450;0;0
+J. S. P. Bellingham;MID;6.0;14;5;287;0;1
+K. Gadou;DEF;3.9;14;5;302;0;1
+N. Schlotterbeck;DEF;5.0;12;3;270;0;0
+S. Guirassy;FWD;8.6;29;5;270;4;0
+W. Anton;DEF;4.5;20;5;450;0;0
+@Club Brugge
+B. Mechele;DEF;4.6;20;5;450;0;0
+C. Borges;MID;6.4;33;5;439;2;3
+F. Potts;MID;5.5;19;5;439;0;0
+H. Lee;DEF;3.9;3;2;119;0;0
+H. Vanaken;MID;6.7;27;5;437;1;0
+H. Vetlesen;MID;5.1;16;5;317;1;1
+J. Seys;DEF;4.8;30;5;449;1;2
+K. Sabbe;DEF;3.9;16;5;373;0;0
+N. Tresoldi;FWD;7.3;37;5;426;5;1
+Y. Sommer;GK;4.5;19;5;450;0;0
+@Como
+N. Paz Martínez;MID;7.2;45;5;408;3;5
+A. Douvikas;FWD;6.8;39;5;336;6;2
+J. Butez;GK;4.5;8;3;270;0;0
+J. Naveros;DEF;4.3;36;5;450;1;2
+L. Da Cunha;MID;5.1;17;5;311;1;1
+L. Milla Manzanares;MID;4.5;26;5;388;1;1
+Y. Couto;DEF;4.0;17;5;339;0;0
+@FC Barcelona
+L. Yamal Nasraoui Ebana;MID;10.2;41;4;360;3;4
+A. Gordon;MID;8.0;28;5;342;3;0
+E. García;DEF;4.5;3;1;73;0;0
+F. López Marín;MID;7.0;23;5;324;1;2
+G. Martín Langreo;DEF;4.0;16;4;360;0;0
+J. Pons;GK;5.0;15;5;450;0;0
+P. Cubarsí Paredes;DEF;5.5;16;4;360;0;0
+P. López;MID;7.5;17;5;311;0;1
+Raphinha;MID;9.6;34;4;215;4;0
+Rodri;MID;6.9;7;4;249;0;0
+X. Espart Font;DEF;4.5;8;1;74;1;0
+@FC Bayern München
+A. Pavlović;MID;5.0;8;3;270;0;0
+D. Upamecano;DEF;5.6;32;5;404;1;0
+H. Kane;FWD;11.2;39;4;360;4;3
+J. Kimmich;MID;6.5;17;4;350;0;1
+M. Olise;MID;9.1;23;3;253;2;1
+@Fenerbahçe
+A. Brown;DEF;4.6;30;9;780;3;1
+E. Santana de Moraes;GK;4.9;12;7;630;0;0
+İ. Kahveci;MID;5.5;8;8;353;0;0
+M. Greenwood;MID;7.5;29;11;761;4;3
+M. Guendouzi Olié;MID;5.9;14;10;822;0;0
+M. Škriniar;DEF;5.0;16;11;990;0;1
+N. Aké;DEF;4.8;5;9;697;0;0
+N. Cabral Semedo;DEF;4.9;13;10;850;0;1
+N. Kanté;MID;5.4;14;8;703;0;0
+O. Aydın;MID;5.0;18;10;401;1;0
+@Feyenoord
+A. Hadj;MID;6.7;21;5;432;1;0
+C. Vanhoutte;MID;4.5;10;5;363;0;0
+I. Ferri;FWD;5.5;10;5;318;1;0
+J. St. Juste;DEF;4.5;8;3;248;0;0
+L. Valente;MID;5.0;14;5;378;0;1
+O. Targhalline;MID;5.0;14;5;404;0;0
+T. Watanabe;DEF;4.2;4;4;140;0;0
+@Galatasaray
+A. Bardakcı;DEF;4.4;15;3;270;0;0
+B. Yılmaz;MID;5.5;16;5;390;0;1
+D. Sánchez Mina;DEF;4.6;31;5;450;0;1
+G. Gomes Sara;MID;5.0;7;5;201;0;0
+I. Jakobs;DEF;4.3;17;5;437;0;0
+L. Torreira Di Pascua;MID;6.1;21;5;436;1;0
+R. Sallai;DEF;5.0;14;4;271;0;1
+U. Çakır;GK;5.0;18;5;450;0;0
+V. Osimhen;FWD;7.9;13;3;264;1;0
+Y. Akgün;MID;5.0;17;5;431;1;0
+@Inter
+A. Bastoni;DEF;4.9;8;4;289;0;0
+A. Diouf;MID;4.9;7;4;215;0;0
+C. Zopalato Neves;DEF;4.4;42;4;353;2;0
+F. Dimarco;DEF;5.0;17;4;276;0;2
+J. Martínez Riera;GK;4.6;24;5;450;0;0
+M. Akanji;DEF;5.0;20;4;355;0;0
+M. Thuram;FWD;7.4;7;5;343;0;0
+N. Barella;MID;6.5;22;5;392;0;1
+P. Zieliński;MID;5.0;14;4;227;1;0
+Y. Bisseck;DEF;4.5;24;5;391;1;0
+@LASK
+A. Andrade Cedeño;DEF;4.5;14;6;570;0;0
+C. Lang;MID;4.5;15;7;335;1;0
+G. Bello;DEF;4.5;3;3;300;0;0
+J. Tornich;DEF;3.9;24;7;639;0;2
+K. Mølgaard Jørgensen;DEF;4.7;36;7;542;2;1
+M. Bogarde;MID;4.4;11;5;370;0;0
+R. Ljubicic;MID;5.7;29;7;507;3;1
+S. Horvath;MID;4.8;11;7;454;0;2
+@LOSC Lille
+A. Souza Ribeiro;DEF;4.7;24;4;360;1;1
+B. Özer;GK;4.4;14;5;450;0;0
+H. Haraldsson;MID;5.5;15;5;447;0;1
+N. Bentaleb;MID;4.4;10;4;283;0;0
+N. Mukau;MID;4.5;12;5;359;0;0
+N. Ngoy;DEF;4.5;22;5;450;0;1
+R. Perraud;DEF;4.4;4;4;167;0;0
+@Lens
+F. Thauvin;MID;6.7;22;5;372;1;1
+M. Udol;DEF;4.4;13;5;450;1;0
+R. Aguilar;DEF;4.6;17;4;232;2;0
+R. Risser;GK;4.4;4;5;450;0;0
+@Liverpool
+A. Becker;GK;5.9;17;5;450;0;1
+A. Isak;FWD;7.4;24;4;222;3;1
+A. Mac Allister;MID;6.8;26;5;271;3;0
+C. Gakpo;FWD;7.5;9;3;114;0;2
+F. Wirtz;MID;8.5;28;5;338;2;1
+J. Jacquet;DEF;5.0;22;5;406;0;0
+Milos Kerkez;DEF;4.9;13;3;192;0;0
+R. Araújo da Silva;DEF;4.8;33;4;288;2;1
+V. van Dijk;DEF;6.0;10;5;315;0;0
+@Manchester City
+A. Khusanov;DEF;4.5;9;4;312;0;0
+E. Anderson;MID;7.0;26;5;381;1;1
+E. Fernández;MID;7.5;27;5;398;1;2
+E. Haaland;FWD;11.2;30;4;360;5;0
+G. Donnarumma;GK;6.0;15;5;450;0;0
+I. Ndiaye;MID;6.5;15;4;182;0;3
+J. Gvardiol;DEF;5.4;10;4;300;0;0
+M. Cherki;MID;7.0;24;5;378;2;0
+M. Guehi;DEF;4.9;15;4;360;0;0
+M. Nunes;DEF;4.9;11;4;303;0;0
+R. Santos Gato Alves Dias;DEF;5.5;14;4;230;0;0
+@Manchester United
+B. Fernandes;MID;9.0;41;5;415;4;1
+B. Mbeumo;FWD;7.0;16;5;428;0;1
+H. Maguire;DEF;4.9;8;4;278;0;0
+J. Dalot Teixeira;DEF;4.5;8;4;296;0;0
+M. Carneiro Da Cunha;MID;7.0;22;4;236;3;0
+S. Lammens;GK;4.4;14;5;450;0;0
+Y. Tielemans;MID;6.5;10;5;331;0;1
+@Napoli
+A. Meret;GK;4.3;5;3;226;0;0
+A. Rrahmani;DEF;4.5;16;5;450;1;0
+G. Di Lorenzo;DEF;4.8;4;3;270;0;0
+K. De Bruyne;MID;7.0;14;5;435;0;1
+R. Højlund;FWD;8.0;17;5;421;1;1
+R. Marín Zamora;DEF;4.4;3;4;340;0;0
+S. Lobotka;MID;5.3;5;3;126;0;0
+S. McTominay;MID;7.5;27;4;331;3;0
+@PSV
+G. Til;MID;5.5;18;5;450;1;0
+I. Perišić;MID;6.5;17;5;403;1;0
+K. Sano;MID;4.6;25;5;438;1;0
+L. Geertruida;DEF;4.5;19;5;437;0;0
+M. Ferreira dos Santos;DEF;4.0;12;3;261;0;0
+R. van Bommel;MID;5.4;8;4;326;0;0
+S. Dest;DEF;5.1;24;5;450;1;0
+@Paris Saint Germain
+D. Doue;MID;8.7;35;3;218;3;2
+A. Hakimi Mouh;DEF;6.0;21;5;408;0;1
+F. Ruiz Peña;MID;7.0;40;5;444;4;1
+F. Torres García;FWD;7.2;21;5;246;3;0
+J. Gonçalves Neves;MID;6.1;26;4;273;1;3
+L. Hernández Pi;DEF;4.5;20;5;211;1;0
+M. Safonov;GK;5.5;15;5;450;0;0
+V. Machado Ferreira;MID;7.7;36;5;434;2;1
+W. Pacho Tenorio;DEF;6.0;24;5;424;0;1
+W. Zaire Emery;MID;4.9;7;3;127;0;1
+@Porto
+A. Costa;DEF;4.4;13;5;380;0;0
+A. Valente Silva;FWD;5.8;5;4;220;0;0
+D. Meireles Costa;GK;5.0;18;5;450;0;0
+E. Aquino Cossa;MID;6.0;15;5;433;0;1
+G. Veiga Novas;MID;5.2;30;5;369;2;1
+J. Bednarek;DEF;4.6;22;3;270;1;0
+J. Kiwior;DEF;4.6;27;5;450;1;0
+P. Rosario;MID;4.5;17;5;450;0;0
+V. Froholdt;MID;4.4;12;4;316;0;0
+@RB Leipzig
+A. Nordby Nusa;MID;6.0;30;5;417;3;0
+D. Raum;DEF;4.5;20;5;433;1;0
+E. Banzuzi;FWD;5.0;8;4;232;0;0
+M. Vandevoordt;GK;4.7;18;5;450;0;0
+N. El Aynaoui;MID;5.0;15;5;407;0;0
+W. Orban;DEF;4.5;12;5;450;0;0
+@Real Betis
+A. dos Santos;MID;7.0;18;5;381;0;1
+A. Ezzalzouli;MID;6.5;19;4;357;1;1
+F. Alarcón Suárez;MID;6.8;32;5;319;2;2
+F. García Torres;DEF;4.6;25;5;299;0;1
+H. Bellerín Moruno;DEF;4.4;9;2;172;0;0
+M. Bartra Aregall;DEF;4.8;27;3;270;2;0
+M. Roca Junqué;MID;4.4;9;5;257;0;0
+Natan;DEF;4.0;13;4;331;0;0
+P. Fornals Malla;MID;5.0;10;3;157;0;1
+@Real Madrid
+K. Mbappé;FWD;11.1;48;5;448;6;2
+A. Guler;MID;6.6;26;3;179;1;5
+A. Tchouaméni;MID;6.0;4;3;126;0;0
+D. Huijsen;DEF;4.4;7;3;225;0;0
+F. Valverde Dipetta;MID;7.1;33;5;383;3;0
+I. Konaté;DEF;5.0;7;3;225;0;0
+J. Bellingham;MID;8.5;28;5;399;2;1
+M. Cucurella;DEF;6.0;14;5;359;0;1
+T. Courtois;GK;6.0;13;5;450;0;0
+V. Júnior;MID;9.5;16;5;387;1;0
+Y. Diomande;MID;7.5;22;5;256;1;2
+@Roma
+B. Cristante;MID;4.6;12;3;208;1;0
+D. Malen;FWD;6.9;36;5;337;5;3
+G. Mancini;DEF;4.4;8;5;292;0;0
+M. Hermoso Canseco;DEF;4.7;37;5;414;2;0
+M. Malvano;FWD;6.0;21;5;349;1;3
+M. Svilar;GK;4.5;4;2;180;0;0
+O. N'Dicka;DEF;4.4;9;4;284;0;0
+@Sabah
+S. Pokatilov;GK;4.5;21;13;1200;0;0
+T. Puchacz;DEF;4.5;15;13;1171;0;6
+@Shakhtar Donetsk
+M. Matviyenko;DEF;4.5;15;5;450;0;0
+N. Martins da Silva;MID;5.4;8;5;218;0;0
+O. Ocheretko;MID;4.5;15;5;432;0;0
+P. Azevedo Pereira;DEF;4.0;17;5;450;0;0
+V. Bondar;DEF;4.5;16;5;450;0;0
+V. Tobias da Silva;DEF;4.0;19;5;442;1;0
+@Slavia Praha
+D. Šturm;FWD;5.7;17;4;288;2;0
+D. Zima;DEF;4.5;12;5;406;0;0
+E. Ayaosi;MID;4.5;13;5;424;0;1
+M. Chytil;FWD;4.8;7;5;255;0;0
+T. Holeš;DEF;4.3;11;3;242;0;0
+W. Nowak;MID;4.5;16;5;380;1;0
+@Slovan Bratislava
+D. Takáč;GK;4.4;8;9;840;0;0
+K. Bajrič;DEF;4.4;6;10;862;0;1
+K. Wimmer;DEF;3.8;3;5;160;0;0
+T. Barseghyan;MID;4.8;7;8;497;0;1
+@Sporting CP
+G. Cipriano Catamo;MID;6.7;21;5;386;1;0
+G. Inácio;DEF;4.5;19;5;450;0;0
+I. Doumbia;MID;4.6;23;5;403;2;0
+L. Suárez Charris;FWD;7.4;37;5;425;6;0
+M. Araújo Vilches;MID;5.5;21;5;448;0;0
+R. Dantas da Silva;GK;5.0;10;2;180;0;0
+S. Altimira Clavell;DEF;4.0;23;5;450;0;0
+@VfB Stuttgart
+D. Seimen;GK;4.3;4;2;180;0;0
+D. Undav;FWD;7.2;18;5;383;1;2
+E. Demirović;FWD;6.3;28;5;253;4;0
+F. Jeltsch;MID;4.5;9;3;232;0;0
+J. Chabot;DEF;4.6;21;5;450;0;0
+J. Karaboue Vagnomann;DEF;4.1;18;4;229;0;0
+M. Mittelstädt;DEF;4.5;13;4;356;0;0
+R. Hendriks;DEF;4.0;15;5;379;0;0
+@Viking
+Ľ. Belko;GK;4.0;3;1;90;0;0
+@Villarreal
+A. Freeman;DEF;3.8;3;5;195;0;0
+A. Moleiro González;MID;4.9;5;5;239;0;0
+A. Pérez Gutiérrez;FWD;6.0;15;4;175;0;3
+G. Mikautadze;FWD;6.0;18;5;255;2;1
+P. Gueye;MID;5.0;18;5;444;0;0
+P. Gulácsi;GK;3.8;4;4;270;0;0
+R. Palma Veiga;DEF;4.3;10;5;450;0;0

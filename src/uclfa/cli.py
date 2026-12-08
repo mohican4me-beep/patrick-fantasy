@@ -737,7 +737,8 @@ def cmd_pool_build(args: argparse.Namespace) -> int:
     from uclfa.model.pool import build_pool, load_baseline
 
     folder = DATA_DIR / "players"
-    stats = Path(args.stats) if args.stats else max(folder.glob("ffscout-*.txt"), default=None)
+    league = [p for p in folder.glob("ffscout-*.txt") if not p.name.startswith("ffscout-ucl-")]
+    stats = Path(args.stats) if args.stats else max(league, default=None)
     if stats is None or not stats.exists():
         print("No stats file found in data/players.")
         return 1
@@ -773,6 +774,7 @@ def cmd_pool_build(args: argparse.Namespace) -> int:
             "scoring": load_rules().scoring,
             "settings": load_calibration_settings(),
             "source": f"data/players/{ucl_files[-1].name}",
+            "date": cutoff,
         }
     pool = build_pool(stats, folder / "overrides.yaml", load_baseline(), news, ucl=ucl)
     for player in pool["players"]:

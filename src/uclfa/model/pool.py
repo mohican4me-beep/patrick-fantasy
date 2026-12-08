@@ -87,6 +87,9 @@ def apply_ucl(players: list[dict[str, Any]], ucl: dict[str, Any]) -> None:
 
     for p in players:
         row = ucl["rows"].get((p["name"], p["club"]))
+        if row is not None:  # the newer file has the current price
+            p["price"], p["price_tag"] = row["price"], "third_party"
+            p["price_source"], p["price_date"] = ucl["source"], ucl["date"]
         team = ucl["teams"].get(p["club"])
         if row is None or team is None or "start_prob" not in p:
             continue

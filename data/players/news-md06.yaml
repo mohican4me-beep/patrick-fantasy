@@ -1,0 +1,223 @@
+# Team news for Matchday 6 (applied by `uclfa pool build`; replaces news-md05.yaml).
+# An entry is a name (this matchday only) or {name, until_matchday}.
+matchday: 6
+read_on: "2026-12-08"
+source: "UEFA.com, 'Champions League predicted line-ups: Matchday 6 team news' (8 Dec 2026); Kane long-term absence carried from Matchday 5 reports"
+out:
+  - {name: H. Kane, until_matchday: 10}   # ankle surgery, about 3 months
+  - L. Yamal Nasraoui Ebana
+  - P. López            # Pedri, thigh
+  - F. Ruiz Peña
+  - D. Doue
+  - B. Saka
+  - A. Lookman
+  - C. Romero
+  - V. Osimhen
+  - S. Lobotka
+  - A. Meret
+  - H. Evjen
+  - A. Andrade Cedeño
+  - J. St. Juste
+  - A. Hadj
+  - C. Zopalato Neves   # Carlos Augusto, calf
+  - A. Bastoni
+  - J. Chabot
+  - D. Šturm
+  - X. Espart Font
+doubtful:
+  - K. Mbappé
+  - M. Cherki
+  - D. Upamecano
+  - M. Mittelstädt
+  - S. Guirassy
+  - C. Gakpo
+  - K. De Bruyne
+  - C. Vanhoutte
+  - D. Svensson
+  - W. Anton
+  - F. Jeltsch
+  - H. Maguire
+not_in_xi:
+  - Y. Diomande
+  - M. Thuram
+  - K. Lee
+  - M. Bartra Aregall
+  - A. Brignoli
+predicted_xi:
+  - J. Pons
+  - Raphinha
+  - F. López Marín
+  - A. Gordon
+  - Rodri
+  - G. Martín Langreo
+  - E. García
+  - P. Cubarsí Paredes
+  - G. Donnarumma
+  - J. Gvardiol
+  - M. Guehi
+  - M. Nunes
+  - E. Anderson
+  - E. Fernández
+  - I. Ndiaye
+  - E. Haaland
+  - A. Hakimi Mouh
+  - W. Pacho Tenorio
+  - M. Safonov
+  - V. Machado Ferreira
+  - J. Gonçalves Neves
+  - W. Zaire Emery
+  - N. Jackson
+  - Z. Suzuki
+  - J. McGinn
+  - B. Kamara
+  - V. Nilsson Lindelöf
+  - M. Cash
+  - I. Maatsen
+  - B. Fernandes
+  - B. Mbeumo
+  - S. Lammens
+  - J. Dalot Teixeira
+  - M. Olise
+  - J. Kimmich
+  - A. Pavlović
+  - N. Tresoldi
+  - H. Vanaken
+  - B. Mechele
+  - J. Seys
+  - K. Sabbe
+  - Y. Sommer
+  - F. Potts
+  - H. Vetlesen
+  - S. McTominay
+  - R. Højlund
+  - A. Rrahmani
+  - G. Di Lorenzo
+  - D. Malen
+  - M. Hermoso Canseco
+  - O. N'Dicka
+  - M. Svilar
+  - B. Cristante
+  - L. Suárez Charris
+  - G. Inácio
+  - S. Altimira Clavell
+  - N. Paz Martínez
+  - A. Douvikas
+  - J. Naveros
+  - Y. Couto
+  - J. Butez
+  - L. Da Cunha
+  - Natan
+  - A. Ezzalzouli
+  - F. García Torres
+  - R. Calafiori
+  - E. Konsa Ngoyo
+  - G. dos Santos Magalhães
+  - D. Raya Martin
+  - D. Rice
+  - M. Ødegaard
+  - K. Havertz
+  - T. Courtois
+  - F. Valverde Dipetta
+  - D. Huijsen
+  - M. Cucurella
+  - A. Tchouaméni
+  - A. Guler
+  - J. Bellingham
+  - V. Júnior
+  - G. Kobel
+  - K. Gadou
+  - N. Schlotterbeck
+  - F. Nmecha
+  - J. S. P. Bellingham
+  - J. Martínez Riera
+  - Y. Bisseck
+  - M. Akanji
+  - N. Barella
+  - P. Zieliński
+  - F. Dimarco
+  - A. Becker
+  - R. Araújo da Silva
+  - J. Jacquet
+  - V. van Dijk
+  - Milos Kerkez
+  - A. Mac Allister
+  - F. Wirtz
+  - A. Isak
+  - D. Meireles Costa
+  - A. Costa
+  - J. Kiwior
+  - J. Bednarek
+  - V. Froholdt
+  - P. Rosario
+  - G. Veiga Novas
+  - L. Geertruida
+  - S. Dest
+  - K. Sano
+  - G. Til
+  - I. Perišić
+  - R. van Bommel
+  - A. Grimaldo García
+  - D. Hancko
+  - G. Simeone
+  - Pablo Barrios Rivas
+  - A. Rodríguez
+  - M. Llorente Moreno
+  - F. Thauvin
+  - M. Udol
+  - R. Risser
+  - R. Hendriks
+  - E. Demirović
+  - J. Karaboue Vagnomann
+  - B. Özer
+  - N. Ngoy
+  - N. Mukau
+  - N. Bentaleb
+  - H. Haraldsson
+  - M. Vandevoordt
+  - D. Raum
+  - W. Orban
+  - N. El Aynaoui
+  - E. Banzuzi
+  - A. Nordby Nusa
+  - S. Pilios
+  - H. Moukoudi
+  - F. Bem Relvas Vito Oliveira
+  - R. Marin
+  - L. Jović
+  - U. Çakır
+  - D. Sánchez Mina
+  - A. Bardakcı
+  - I. Jakobs
+  - L. Torreira Di Pascua
+  - Y. Akgün
+  - B. Yılmaz
+  - V. Tobias da Silva
+  - V. Bondar
+  - M. Matviyenko
+  - O. Ocheretko
+  - D. Takáč
+  - K. Bajrič
+  - T. Barseghyan
+  - D. Zima
+  - T. Holeš
+  - W. Nowak
+  - E. Ayaosi
+  - M. Chytil
+  - S. Pokatilov
+  - T. Puchacz
+  - M. Škriniar
+  - N. Cabral Semedo
+  - A. Brown
+  - N. Kanté
+  - O. Aydın
+  - M. Greenwood
+  - J. Tornich
+  - K. Mølgaard Jørgensen
+  - M. Bogarde
+  - R. Ljubicic
+  - S. Horvath
+  - P. Gulácsi
+  - P. Gueye
+  - A. Moleiro González
+  - G. Mikautadze
+  - A. Freeman

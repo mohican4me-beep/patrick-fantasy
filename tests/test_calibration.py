@@ -108,6 +108,12 @@ def test_blending_moves_towards_ucl_by_the_weight_and_never_past(rules):
     assert out["bonus_weight"] == pytest.approx(w, abs=1e-3)
 
 
+def test_qualifying_rounds_are_not_blended(rules):
+    """A club whose apps exceed its league-phase matches includes qualifiers: skip it."""
+    q = {"position": "MID", "ucl_points": 30, "apps": 10, "minutes": 800, "goals": 3, "assists": 1}
+    assert blend_inputs(dict(BASE), q, 5, 10, rules.scoring, CAL) == {}
+
+
 def test_no_ucl_minutes_keeps_the_baseline_and_defenders_get_no_bonus(rules):
     none = {"position": "MID", "ucl_points": 0, "apps": 0, "minutes": 0, "goals": 0, "assists": 0}
     assert blend_inputs(dict(BASE), none, 4, 10, rules.scoring, CAL) == {}

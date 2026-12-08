@@ -176,6 +176,8 @@ def blend_inputs(
     fields. `team_matches` and `team_goals` are his club's finished UCL matches and goals."""
     if "start_prob" not in player or ucl["minutes"] <= 0 or team_matches <= 0:
         return {}
+    if ucl["apps"] > team_matches:
+        return {}  # the source counts qualifying rounds for this club: not comparable
     w = ucl["minutes"] / (ucl["minutes"] + s.prior_minutes)
     starts_est = min(ucl["apps"], ucl["minutes"] / max(player["minutes_if_start"], 60))
     out: dict[str, Any] = {

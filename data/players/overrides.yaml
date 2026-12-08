@@ -2,23 +2,17 @@
 # Key: the player's name exactly as in the stats file. Any pool field can be set here;
 # add a `why` and a source. Prices Patrick read in the game are tagged entered.
 # Names are mapped to those in Patrick's squad file (squads/md05-2-wildcard.yaml).
+# Prices come from the newest stats file; the 23 November game prices were removed on
+# 8 December because prices had moved.
 overrides:
   # Patrick's squad after the Matchday 5 Wildcard.
-  "J. Pons": {name: "Joan Garcia", price: 5.0, price_tag: entered, price_date: "2026-11-23"}
-  "G. Donnarumma": {price: 6.0, price_tag: entered, price_date: "2026-11-23"}
-  "R. Calafiori": {price: 4.5, price_tag: entered, price_date: "2026-11-23"}
-  "J. Gvardiol": {price: 5.5, price_tag: entered, price_date: "2026-11-23"}
-  "A. Grimaldo García": {name: "A. Grimaldo", price: 5.5, price_tag: entered, price_date: "2026-11-23"}
-  "A. Hakimi Mouh": {name: "A. Hakimi", price: 6.0, price_tag: entered, price_date: "2026-11-23"}
+  "J. Pons": {name: "Joan Garcia"}
+  "A. Grimaldo García": {name: "A. Grimaldo"}
+  "A. Hakimi Mouh": {name: "A. Hakimi"}
   "J. Naveros": {name: "J. Ramon", why: "Jacobo Ramón; the game shows J. Ramón (Como DEF)"}
-  "F. López Marín": {name: "Fermin Lopez", price: 7.0, price_tag: entered, price_date: "2026-11-23"}
-  "Raphinha": {price: 9.6, price_tag: entered, price_date: "2026-11-23"}
-  "A. Rodríguez": {name: "Alex Baena", price: 5.6, price_tag: entered, price_date: "2026-11-23", why: "Álex Baena; the game shows Álex Baena (Atlético MID) at 5.6"}
+  "F. López Marín": {name: "Fermin Lopez"}
+  "A. Rodríguez": {name: "Alex Baena", why: "Álex Baena; the game shows Álex Baena (Atlético MID) at 5.6"}
   "M. Cherki": {name: "R. Cherki"}
-  "K. Mbappé": {name: "K. Mbappe", price: 11.1, price_tag: entered, price_date: "2026-11-23"}
-  "N. Jackson": {price: 7.3, price_tag: entered, price_date: "2026-11-23"}
-  "A. Isak": {price: 7.4, price_tag: entered, price_date: "2026-11-23"}
+  "K. Mbappé": {name: "K. Mbappe"}
   # Seen in the game on 23 November, not owned.
-  "C. Zopalato Neves": {name: "Carlos Augusto", price: 4.2, price_tag: entered, price_date: "2026-11-23"}
-  "F. Ruiz Peña": {price: 6.8, price_tag: entered, price_date: "2026-11-23"}
-  "N. Paz Martínez": {price: 7.1, price_tag: entered, price_date: "2026-11-23"}
+  "C. Zopalato Neves": {name: "Carlos Augusto"}
