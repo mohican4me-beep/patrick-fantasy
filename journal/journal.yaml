@@ -19,5 +19,17 @@ entries:
     estimate: 98.8  # Claude's proposed team before Patrick's three changes
     estimate_author: Claude
     estimate_tag: analyst_estimate
-    outcome: null
+    outcome: "91 points (official, confirmed by Patrick 8 Dec). Estimate was for the unchanged proposal."
     note: "Bank after the Wildcard not yet known, so squad file md05-2 waits for it."
+  - kind: decision
+    matchday: 6
+    date: "2026-12-08"
+    summary: "Two free transfers: Fermin Lopez -> B. Fernandes, G. Simeone -> Gabriel Veiga. Bank 1.6."
+    decision: >-
+      Claude proposed Fernandes and Thauvin (+14.0 over MD6-8). Patrick chose Veiga instead of
+      Thauvin (Lens concede too many). Claude's estimate for this pair: +11.9 over MD6-8 against
+      keeping the squad. Claude advised a Tuesday captain (Fernandes or Raphinha) over the doubtful Mbappe.
+    estimate: 11.9
+    estimate_author: Claude
+    estimate_tag: analyst_estimate
+    outcome: null

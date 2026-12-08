@@ -1,0 +1,30 @@
+# Pistolia Fc, Matchday 6 after two transfers, from Patrick's screenshot of 8 Dec 2026 (17:57 Athens).
+# Bank 1.6 as stated by Patrick from the game. Transfers: Fermin Lopez -> B. Fernandes,
+# G. Simeone -> Gabriel Veiga. Prices of the two new players are the third-party figures
+# (data/players/ffscout-ucl-2026-12-08.txt): 2.3 + 7.0 + 6.5 - 9.0 - 5.2 reproduces the bank of 1.6.
+# Other prices as in md05-2. free_transfers 0: MD6 allowance 2 (no carry after the Wildcard), both used.
+# Lineup and bench order as shown in the screenshot; captain Mbappe at the time of the screenshot.
+
+matchday: 6
+label: transfers
+bank: 1.6
+free_transfers: 0
+chips_used: [limitless, wildcard]
+note: "MD5 total 91 points, confirmed by Patrick."
+
+players:
+  - {name: "Joan Garcia", club: "Barcelona", position: GK, price: 5.0, role: starter}
+  - {name: "J. Gvardiol", club: "Man City", position: DEF, price: 5.5, role: starter}
+  - {name: "A. Hakimi", club: "Paris", position: DEF, price: 6.0, role: starter}
+  - {name: "J. Ramon", club: "Como", position: DEF, price: 4.1, role: starter}
+  - {name: "A. Grimaldo", club: "Atletico Madrid", position: DEF, price: 5.5, role: starter}
+  - {name: "B. Fernandes", club: "Man Utd", position: MID, price: 9.0, role: starter}
+  - {name: "Raphinha", club: "Barcelona", position: MID, price: 9.6, role: starter}
+  - {name: "Alex Baena", club: "Atletico Madrid", position: MID, price: 5.6, role: starter}
+  - {name: "R. Cherki", club: "Man City", position: MID, price: 7.0, role: starter}
+  - {name: "K. Mbappe", club: "Real Madrid", position: FWD, price: 11.1, role: starter, captain: true}
+  - {name: "N. Jackson", club: "Aston Villa", position: FWD, price: 7.3, role: starter}
+  - {name: "G. Donnarumma", club: "Man City", position: GK, price: 6.0, role: bench}
+  - {name: "A. Isak", club: "Liverpool", position: FWD, price: 7.4, role: bench, bench_order: 1}
+  - {name: "G. Veiga Novas", club: "Porto", position: MID, price: 5.2, role: bench, bench_order: 2}
+  - {name: "R. Calafiori", club: "Arsenal", position: DEF, price: 4.5, role: bench, bench_order: 3}
