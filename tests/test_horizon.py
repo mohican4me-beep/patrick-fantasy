@@ -192,3 +192,79 @@ def test_team_news_applies_to_its_matchdays_only():
     )
     assert p.for_matchday(5).start_prob == 0.0 and p.for_matchday(6).start_prob == 0.0
     assert p.for_matchday(7).start_prob == 0.9
+
+
+def _squad_days():
+    P = Position
+    players = [
+        ("gk_tue", P.GK),
+        ("gk_wed", P.GK),
+        ("d1_tue", P.DEF),
+        ("d2_tue", P.DEF),
+        ("d3_wed", P.DEF),
+        ("d4_wed", P.DEF),
+        ("d5_wed", P.DEF),
+        ("m1_tue", P.MID),
+        ("m2_tue", P.MID),
+        ("m3_tue", P.MID),
+        ("m4_wed", P.MID),
+        ("m5_wed", P.MID),
+        ("f1_tue", P.FWD),
+        ("f2_wed", P.FWD),
+        ("f3_wed", P.FWD),
+    ]
+    day = {n: "2026-12-08" if n.endswith("tue") else "2026-12-09" for n, _ in players}
+    # Wednesday players are rated higher, so best_lineup alone would bench Tuesday players.
+    xp = {n: (3.0 if n.endswith("tue") else 6.0) for n, _ in players}
+    xp["m1_tue"] = 7.0
+    return players, xp, day
+
+
+def test_first_day_lineup_starts_every_first_day_player(rules):
+    """[manual_substitutions] [captain_switch] A first-day player on the bench cannot come
+    on later; a later-day bench player can. So every Tuesday player starts if the formation
+    allows, and the captain is a Tuesday player (the armband can move on, never back)."""
+    from uclfa.horizon import first_day_lineup
+
+    players, xp, day = _squad_days()
+    lu = first_day_lineup(players, xp, day, rules, matchday=6)
+    tuesday = {n for n, _ in players if n.endswith("tue")}
+    assert tuesday <= set(lu.starters)
+    assert lu.first_day == "2026-12-08"
+    assert lu.first_day_on_bench == []
+    assert lu.captain == "m1_tue"
+    assert lu.later_bench == lu.bench
+    assert all(day[n] == "2026-12-09" for n in lu.bench)
+    validators_formation_ok(lu.starters, players, rules)
+
+
+def validators_formation_ok(starters, players, rules):
+    pos = dict(players)
+    counts = {p: sum(pos[n] is p for n in starters) for p in Position}
+    assert len(starters) == rules.lineup.size
+    assert counts[Position.GK] == 1
+    for p, k in rules.lineup.minimum.items():
+        assert counts[p] >= k
+
+
+def test_first_day_lineup_skips_a_first_day_player_ruled_out(rules):
+    """[manual_substitutions] A Tuesday player with no expected points (ruled out) is not
+    forced in; a Wednesday player who can be swapped later takes the place."""
+    from uclfa.horizon import first_day_lineup
+
+    players, xp, day = _squad_days()
+    xp["f1_tue"] = 0.0
+    lu = first_day_lineup(players, xp, day, rules, matchday=6)
+    assert "f1_tue" not in lu.starters
+
+
+def test_first_day_lineup_is_the_best_eleven_without_between_days_changes(rules):
+    """[mid_matchday_changes_excluded] On matchday 8 there are no between-days changes, so
+    the eleven is simply the best by expected points."""
+    from uclfa.horizon import first_day_lineup
+
+    players, xp, day = _squad_days()
+    lu = first_day_lineup(players, xp, day, rules, matchday=8)
+    best = best_lineup(players, xp, rules)
+    assert set(lu.starters) == set(best.starters) and lu.points == best.points
+    assert lu.first_day is None

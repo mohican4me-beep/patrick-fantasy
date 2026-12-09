@@ -166,3 +166,13 @@ def test_rules_file_rejects_inconsistent_quotas(rules_copy):
 
     with pytest.raises(ValidationError):
         rules_copy(break_quota)
+
+
+def test_between_days_changes_are_final_and_close_at_next_kickoff(rules):
+    """[changes_irreversible] [substitution_window] Both stated on UEFA's rules page
+    (read 9 Dec 2026): confirmed changes cannot be reversed, and the window closes when the
+    next day's matches kick off."""
+    for rule_id in ("changes_irreversible", "substitution_window"):
+        assert rules.status(rule_id) is Status.CONFIRMED
+    assert "cannot be reversed" in rules.rule_register["changes_irreversible"].summary
+    assert "first kick-off" in rules.rule_register["substitution_window"].summary

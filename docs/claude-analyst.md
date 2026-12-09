@@ -55,6 +55,25 @@ part of that conversation.
 - It never changes your UEFA team. You make every change in the UEFA app.
 - It does not fetch anything from UEFA.
 
+## Matchdays played over two days
+
+The game's between-days rules decide how a lineup is suggested (`rules/2026-27.yaml`, and
+your confirmations in `rules/confirmations.yaml`):
+
+- Changes open when all of a day's matches are over and close at the next day's first
+  kick-off. They are made from team news; later line-ups are not out in time.
+- Only a bench player whose team is still to play can come on, and the player taken off
+  scores 0. A goalkeeper replaces a goalkeeper, so with both keepers on the same day the
+  outfield bench players are the only possible swaps.
+- The armband can move to a later player (also one just brought on), never back.
+- Confirmed changes cannot be reversed, and any manual change turns off automatic subs.
+
+So before a deadline Claude suggests the eleven with `uclfa lineup --matchday N`: **every
+first-day player starts where the formation allows**, the later-day players fill the rest
+and the bench, and the captain is a first-day player. A first-day player on the bench is
+lost for the matchday; a later-day bench player is an option after day one. Claude checks
+its own advice against the confirmations file before stating a between-days rule.
+
 ## The other routes
 
 The read-only tool server (`uclfa mcp`) is built and tested, and stays available. Setup

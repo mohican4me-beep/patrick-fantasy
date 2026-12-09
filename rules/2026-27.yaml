@@ -137,6 +137,12 @@ register:
   manual_substitutions:
     status: confirmed
     summary: "Up to 4 per break; incoming players' teams must be still to play; a removed player scores 0; a sent-off player cannot be removed."
+  changes_irreversible:
+    status: confirmed
+    summary: "Once substitutions or a captain change are confirmed between playing days they cannot be reversed."
+  substitution_window:
+    status: confirmed
+    summary: "Between-days changes open when all of a day's matches have finished and close at the next day's first kick-off, so they are made from team news, not confirmed line-ups of later matches."
   substitution_limit_reset:
     status: partly_confirmed
     summary: "4 per break is stated. Whether it resets at a second break is not; no remaining 2026/27 matchday has two breaks."

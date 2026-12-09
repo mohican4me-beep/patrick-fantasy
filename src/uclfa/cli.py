@@ -642,6 +642,39 @@ def cmd_evaluate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_lineup(args: argparse.Namespace) -> int:
+    rules = load_rules()
+    state = _saved_state()
+    if state is None:
+        print("No saved squad. Run `uclfa load` first.")
+        return 1
+    view = service.lineup_view(state, rules, args.matchday)
+    if args.json:
+        print(json.dumps(view, indent=1, ensure_ascii=False))
+        return 0
+    print(
+        f"Matchday {view['matchday']} lineup. ANALYST ESTIMATE, {view['points']:.1f} points "
+        "with the captain, before any between-days change."
+    )
+    for note in view["notes"]:
+        print(f"  * {note}")
+
+    def line(e: dict, mark: str = "") -> str:
+        xp = "n/a" if e["expected_points"] is None else f"{e['expected_points']:.1f}"
+        return (
+            f"  {e['position']:3} {(e['name'] + mark)[:22]:22} {xp:>5}  "
+            f"{(e['kickoff_athens'] or '')[:3]:3} {e['opponent'] or ''}"
+        )
+
+    print("Starters:")
+    for e in view["starters"]:
+        print(line(e, " (C)" if e["name"] == view["captain"] else ""))
+    print("Bench:")
+    for e in view["bench"]:
+        print(line(e, " (later)" if e["name"] in view["later_bench"] else ""))
+    return 0
+
+
 def cmd_outlook(args: argparse.Namespace) -> int:
     if args.matchday is None:
         return cmd_team_outlook(args)
@@ -1316,6 +1349,10 @@ def build_parser() -> argparse.ArgumentParser:
     evaluate.add_argument("--to", dest="last", type=int, help="last matchday to judge over")
     evaluate.add_argument("--json", action="store_true")
     evaluate.set_defaults(func=cmd_evaluate)
+    lineup = sub.add_parser("lineup", help="suggested eleven, first-day players first")
+    lineup.add_argument("--matchday", type=int, required=True)
+    lineup.add_argument("--json", action="store_true")
+    lineup.set_defaults(func=cmd_lineup)
     points = sub.add_parser("points", help="player expected points for a matchday (estimate)")
     points.add_argument("--matchday", type=int, required=True)
     points.add_argument("--position", choices=["GK", "DEF", "MID", "FWD"])

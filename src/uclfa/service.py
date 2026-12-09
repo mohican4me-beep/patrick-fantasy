@@ -799,6 +799,7 @@ def player_points_view(
         other = "away" if where == "home" else "home"
         row["opponent"] = f"{m[other]} ({'H' if where == 'home' else 'A'})"
         row["kickoff_athens"] = m["kickoff_athens"]
+        row["kickoff_utc"] = m["kickoff_utc"]
         if m["status"] not in ("fitted", "projected"):
             unavailable(f"no match estimate: {m['reason']}")
             continue
@@ -969,6 +970,70 @@ def player_outlook_view(
             }
         )
     return {"first": first, "last": last, "tag": "analyst_estimate", "players": players}
+
+
+def lineup_view(state: Any, rules: RuleSet, matchday: int, data_dir: Any = None) -> dict[str, Any]:
+    """Suggested eleven, captain and bench for the saved squad in one matchday: every
+    first-day player starts where the formation allows (horizon.first_day_lineup).
+    Analyst estimate; nothing is saved."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    from uclfa.horizon import canonical_state, first_day_lineup
+    from uclfa.ingest.clubs import make_resolver
+    from uclfa.ingest.run import DATA_DIR, latest_snapshot
+
+    data_dir = DATA_DIR if data_dir is None else data_dir
+    resolve, _ = make_resolver(latest_snapshot("fixtures", data_dir), data_dir)
+    state = canonical_state(state, resolve)
+    owned = {sl.player.name for sl in state.squad.slots}
+    view = horizon_views(matchday, matchday, rules, data_dir, owned)[matchday]
+    rows = {r["name"]: r for r in view["players"] if r["name"] in owned}
+    athens = ZoneInfo("Europe/Athens")
+    players, xp, day = [], {}, {}
+    for sl in state.squad.slots:
+        name = sl.player.name
+        r = rows.get(name, {})
+        players.append((name, sl.player.position))
+        xp[name] = r.get("expected_points")
+        k = r.get("kickoff_utc")
+        day[name] = datetime.fromisoformat(k).astimezone(athens).date().isoformat() if k else None
+    lu = first_day_lineup(players, xp, day, rules, matchday)
+
+    def entry(name: str) -> dict[str, Any]:
+        r = rows.get(name, {})
+        return {
+            "name": name,
+            "position": dict(players)[name].value,
+            "kickoff_athens": r.get("kickoff_athens"),
+            "opponent": r.get("opponent"),
+            "expected_points": xp[name],
+        }
+
+    notes = []
+    if lu.first_day:
+        notes.append(
+            "Every first-day player the formation allows starts: a first-day player on the "
+            "bench cannot come on later, a later-day bench player can."
+        )
+    if lu.first_day_on_bench:
+        notes.append(
+            "First-day players left on the bench by the formation: "
+            + ", ".join(lu.first_day_on_bench)
+        )
+    if lu.unknown:
+        notes.append("No estimate (counted as 0): " + ", ".join(lu.unknown))
+    return {
+        "matchday": matchday,
+        "tag": "analyst_estimate",
+        "first_day": lu.first_day,
+        "points": lu.points,
+        "captain": lu.captain,
+        "starters": [entry(n) for n in lu.starters],
+        "bench": [entry(n) for n in lu.bench],
+        "later_bench": lu.later_bench,
+        "notes": notes,
+    }
 
 
 def evaluate_move_view(

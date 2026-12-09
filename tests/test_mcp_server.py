@@ -30,6 +30,7 @@ EXPECTED_TOOLS = {
     "team_outlook",
     "player_outlook",
     "evaluate_move",
+    "suggest_lineup",
     "review_matchday",
     "player_points",
     "get_rules",

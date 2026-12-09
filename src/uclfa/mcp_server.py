@@ -137,6 +137,20 @@ def build_server(
         return with_session(run)
 
     @server.tool()
+    def suggest_lineup(matchday: int) -> dict[str, Any]:
+        """Suggested eleven, captain and bench for the saved squad in `matchday`. Every
+        first-day player starts where the formation allows, because only later-day bench
+        players can come on between playing days. Analyst estimate; nothing is saved."""
+
+        def run(session: Any) -> dict[str, Any]:
+            state = store.latest_team_state(session)
+            if state is None:
+                return {"tag": "unavailable", "note": "No saved squad."}
+            return service.lineup_view(state, current_rules(), matchday, data_dir=data_dir)
+
+        return with_session(run)
+
+    @server.tool()
     def review_matchday(matchday: int) -> dict[str, Any]:
         """Claude's frozen estimates for a finished matchday against players' actual points:
         bias and average error overall, by position and for the squad, against a flat

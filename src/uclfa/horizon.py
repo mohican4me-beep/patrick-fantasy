@@ -65,6 +65,93 @@ def best_lineup(
     return best
 
 
+@dataclass
+class DayLineup:
+    """Starting eleven for a matchday played over more than one day."""
+
+    points: float  # starters plus the captain's extra, before any between-days change
+    starters: list[str]
+    captain: str | None
+    first_day: str | None
+    bench: list[str]  # goalkeeper first, then outfield by expected points
+    first_day_on_bench: list[str]  # first-day players who could not fit (formation)
+    later_bench: list[str]  # bench players who can still come on after the first day
+    unknown: list[str] = field(default_factory=list)
+
+
+def first_day_lineup(
+    players: list[tuple[str, Position]],
+    xp: dict[str, float | None],
+    day: dict[str, str | None],
+    rules: RuleSet,
+    matchday: int,
+) -> DayLineup:
+    """Start every first-day player the formation allows, then the best of the rest.
+
+    Between playing days a bench player can come on only if his team is still to play
+    [manual_substitutions], and the armband can move to a later player but never back
+    [captain_switch]. So a first-day player left on the bench is lost for the matchday,
+    while a later-day player on the bench can still be brought on. The eleven is chosen
+    to start the most first-day players with an estimate above zero, then the most
+    expected points; the captain is the best first-day starter. On a matchday without
+    between-days changes [mid_matchday_changes_excluded] it is simply the best eleven.
+    """
+    value = {name: (xp.get(name) or 0.0) for name, _ in players}
+    days = [d for d in day.values() if d]
+    first = min(days) if days else None
+    split = rules.matchday(matchday).mid_matchday_changes and len(set(days)) > 1
+
+    def early(name: str) -> int:
+        return int(split and day.get(name) == first and value[name] > 0)
+
+    by_pos = {
+        pos: sorted((n for n, p in players if p is pos), key=lambda n: (-early(n), -value[n]))
+        for pos in Position
+    }
+    gks = rules.lineup.exact.get(Position.GK, 1)
+    outfield = rules.lineup.size - gks
+    ranges = [
+        range(rules.lineup.minimum.get(pos, 0), rules.squad.positions[pos] + 1) for pos in OUTFIELD
+    ]
+    best: tuple[tuple[int, float], list[str]] | None = None
+    for counts in itertools.product(*ranges):
+        if sum(counts) != outfield:
+            continue
+        chosen = by_pos[Position.GK][:gks]
+        for pos, k in zip(OUTFIELD, counts, strict=True):
+            if len(by_pos[pos]) < k:
+                break
+            chosen = chosen + by_pos[pos][:k]
+        else:
+            key = (sum(early(n) for n in chosen), round(sum(value[n] for n in chosen), 6))
+            if best is None or key > best[0]:
+                best = (key, chosen)
+    if best is None:
+        raise ValueError("No legal lineup from this squad")
+    starters = best[1]
+    pool = [n for n in starters if early(n)] or starters
+    captain = max(pool, key=lambda n: value[n])
+    points = sum(value[n] for n in starters) + value[captain] * (
+        rules.scoring.captain_multiplier - 1
+    )
+    benched = [n for n, _ in players if n not in starters]
+    pos_of = dict(players)
+    bench = sorted(benched, key=lambda n: (pos_of[n] is not Position.GK, -value[n]))
+    return DayLineup(
+        points=round(points, 2),
+        starters=starters,
+        captain=captain,
+        first_day=first if split else None,
+        bench=bench,
+        # A second first-day goalkeeper cannot start anyway; only outfield players count.
+        first_day_on_bench=[
+            n for n in bench if split and day.get(n) == first and pos_of[n] is not Position.GK
+        ],
+        later_bench=[n for n in bench if split and day.get(n) and day.get(n) != first],
+        unknown=[n for n, _ in players if xp.get(n) is None],
+    )
+
+
 def free_transfers_at(state: Any, matchday: int, rules: RuleSet) -> int | str | None:
     """Free transfers at `matchday` if none are used before it (rules engine).
 
