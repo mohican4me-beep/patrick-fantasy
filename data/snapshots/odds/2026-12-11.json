@@ -1,0 +1,610 @@
+{
+ "source": "odds",
+ "title": "The Odds API (Champions League match odds)",
+ "fetched_at": "2026-12-11T21:56:25.640828+00:00",
+ "url": "https://api.the-odds-api.com/v4/sports/soccer_uefa_champs_league/odds?regions=eu&markets=h2h%2Ctotals&oddsFormat=decimal&dateFormat=iso&apiKey=REDACTED",
+ "record_count": 18,
+ "problems": [],
+ "records": [
+  {
+   "source_id": "0e77f336282d3e01fc055f4874d5fbdb",
+   "kickoff_utc": "2027-01-19T17:45:00+00:00",
+   "home": "Bodø/Glimt",
+   "away": "Atlético Madrid",
+   "bookmakers": 16,
+   "home_price": 3.425,
+   "draw_price": 3.85,
+   "away_price": 1.96,
+   "total_line": 3.5,
+   "total_bookmakers": 7,
+   "over_price": 2.21,
+   "under_price": 1.66,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.52,
+     "under_price": 2.56
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 2,
+     "over_price": 1.79,
+     "under_price": 2.01
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 7,
+     "over_price": 2.21,
+     "under_price": 1.66
+    }
+   ]
+  },
+  {
+   "source_id": "8b3488fd76b7cfd5728f37d0da7f5474",
+   "kickoff_utc": "2027-01-19T17:45:00+00:00",
+   "home": "Galatasaray",
+   "away": "Feyenoord",
+   "bookmakers": 16,
+   "home_price": 1.63,
+   "draw_price": 4.4,
+   "away_price": 4.6,
+   "total_line": 3.5,
+   "total_bookmakers": 8,
+   "over_price": 2.0,
+   "under_price": 1.78,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.405,
+     "under_price": 2.96
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.78,
+     "under_price": 2.04
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 8,
+     "over_price": 2.0,
+     "under_price": 1.78
+    }
+   ]
+  },
+  {
+   "source_id": "6566e3e16419016eb7a8bc3c68ffe9c3",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "AEK Athens",
+   "away": "AS Roma",
+   "bookmakers": 16,
+   "home_price": 3.975,
+   "draw_price": 4.2,
+   "away_price": 1.75,
+   "total_line": 3.5,
+   "total_bookmakers": 7,
+   "over_price": 2.23,
+   "under_price": 1.63,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.48,
+     "under_price": 2.68
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 1,
+     "over_price": 1.74,
+     "under_price": 2.06
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.98,
+     "under_price": 1.83
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 7,
+     "over_price": 2.23,
+     "under_price": 1.63
+    }
+   ]
+  },
+  {
+   "source_id": "9653ebbd2f8c287a59fc9a567b679f37",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "Aston Villa",
+   "away": "Borussia Dortmund",
+   "bookmakers": 16,
+   "home_price": 2.0,
+   "draw_price": 3.725,
+   "away_price": 3.45,
+   "total_line": 3.5,
+   "total_bookmakers": 5,
+   "over_price": 2.27,
+   "under_price": 1.56,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 4,
+     "over_price": 1.58,
+     "under_price": 2.41
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 2,
+     "over_price": 1.9,
+     "under_price": 1.885
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 5,
+     "over_price": 2.27,
+     "under_price": 1.56
+    }
+   ]
+  },
+  {
+   "source_id": "91872b88393bf32a4f4e12104d540f86",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "VfB Stuttgart",
+   "away": "Club Brugge",
+   "bookmakers": 16,
+   "home_price": 1.91,
+   "draw_price": 4.075,
+   "away_price": 3.475,
+   "total_line": 3.5,
+   "total_bookmakers": 9,
+   "over_price": 1.78,
+   "under_price": 2.0,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.33,
+     "under_price": 3.36
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 9,
+     "over_price": 1.78,
+     "under_price": 2.0
+    }
+   ]
+  },
+  {
+   "source_id": "43624afa891637169d3eda9015461f06",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "Inter Milan",
+   "away": "Liverpool",
+   "bookmakers": 15,
+   "home_price": 2.3,
+   "draw_price": 3.9,
+   "away_price": 2.75,
+   "total_line": 3.5,
+   "total_bookmakers": 8,
+   "over_price": 2.07,
+   "under_price": 1.72,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.445,
+     "under_price": 2.79
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.88,
+     "under_price": 1.93
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 8,
+     "over_price": 2.07,
+     "under_price": 1.72
+    }
+   ]
+  },
+  {
+   "source_id": "2258713bb809dc1dc8d141f07e3bb68f",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "Real Madrid",
+   "away": "LASK",
+   "bookmakers": 16,
+   "home_price": 1.1,
+   "draw_price": 10.875,
+   "away_price": 20.0,
+   "total_line": 4.5,
+   "total_bookmakers": 6,
+   "over_price": 2.2,
+   "under_price": 1.625,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.19,
+     "under_price": 4.77
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 1,
+     "over_price": 1.58,
+     "under_price": 2.41
+    },
+    {
+     "line": 4.0,
+     "bookmakers": 2,
+     "over_price": 1.79,
+     "under_price": 1.995
+    },
+    {
+     "line": 4.5,
+     "bookmakers": 6,
+     "over_price": 2.2,
+     "under_price": 1.625
+    }
+   ]
+  },
+  {
+   "source_id": "a2ffc698acf78ca49fbe343fc97f5f10",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "Lille",
+   "away": "ŠK Slovan Bratislava",
+   "bookmakers": 16,
+   "home_price": 1.135,
+   "draw_price": 7.8,
+   "away_price": 16.0,
+   "total_line": 3.5,
+   "total_bookmakers": 8,
+   "over_price": 2.08,
+   "under_price": 1.695,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.415,
+     "under_price": 2.91
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.83,
+     "under_price": 1.96
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 8,
+     "over_price": 2.08,
+     "under_price": 1.695
+    }
+   ]
+  },
+  {
+   "source_id": "e3e54b9233c25d848f6ae905368c2420",
+   "kickoff_utc": "2027-01-19T20:00:00+00:00",
+   "home": "Porto",
+   "away": "Slavia Praha",
+   "bookmakers": 16,
+   "home_price": 1.58,
+   "draw_price": 4.46,
+   "away_price": 5.175,
+   "total_line": 2.5,
+   "total_bookmakers": 7,
+   "over_price": 1.55,
+   "under_price": 2.38,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 7,
+     "over_price": 1.55,
+     "under_price": 2.38
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 2,
+     "over_price": 1.89,
+     "under_price": 1.9
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 2,
+     "over_price": 2.45,
+     "under_price": 1.605
+    }
+   ]
+  },
+  {
+   "source_id": "384ef578e0676ed1d45bc718cb7bc24e",
+   "kickoff_utc": "2027-01-20T17:45:00+00:00",
+   "home": "Fenerbahce",
+   "away": "Villarreal",
+   "bookmakers": 16,
+   "home_price": 2.285,
+   "draw_price": 3.6,
+   "away_price": 2.89,
+   "total_line": 3.5,
+   "total_bookmakers": 7,
+   "over_price": 2.23,
+   "under_price": 1.64,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.53,
+     "under_price": 2.505
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 2,
+     "over_price": 1.82,
+     "under_price": 1.975
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 7,
+     "over_price": 2.23,
+     "under_price": 1.64
+    }
+   ]
+  },
+  {
+   "source_id": "cd26145bfb0206b1158d0abfdba05013",
+   "kickoff_utc": "2027-01-20T17:45:00+00:00",
+   "home": "Sabah FK",
+   "away": "Napoli",
+   "bookmakers": 16,
+   "home_price": 7.3,
+   "draw_price": 5.4,
+   "away_price": 1.37,
+   "total_line": 3.5,
+   "total_bookmakers": 8,
+   "over_price": 2.025,
+   "under_price": 1.755,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.39,
+     "under_price": 3.015
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.76,
+     "under_price": 2.06
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 8,
+     "over_price": 2.025,
+     "under_price": 1.755
+    }
+   ]
+  },
+  {
+   "source_id": "48f79cd0047207b3abaabc81f77cdfc2",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "Real Betis",
+   "away": "Arsenal",
+   "bookmakers": 16,
+   "home_price": 4.4,
+   "draw_price": 3.85,
+   "away_price": 1.78,
+   "total_line": 2.5,
+   "total_bookmakers": 9,
+   "over_price": 1.68,
+   "under_price": 2.15,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 9,
+     "over_price": 1.68,
+     "under_price": 2.15
+    },
+    {
+     "line": 2.75,
+     "bookmakers": 1,
+     "over_price": 1.87,
+     "under_price": 1.93
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 1,
+     "over_price": 2.15,
+     "under_price": 1.68
+    }
+   ]
+  },
+  {
+   "source_id": "5672151d8639c066007f02ddcc05a7ab",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "Sporting Lisbon",
+   "away": "Barcelona",
+   "bookmakers": 16,
+   "home_price": 4.9,
+   "draw_price": 4.9,
+   "away_price": 1.55,
+   "total_line": 3.5,
+   "total_bookmakers": 9,
+   "over_price": 1.79,
+   "under_price": 1.95,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.315,
+     "under_price": 3.455
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 9,
+     "over_price": 1.79,
+     "under_price": 1.95
+    }
+   ]
+  },
+  {
+   "source_id": "6ea445f99fb0846e5d565dacd37ca106",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "Manchester United",
+   "away": "Bayern Munich",
+   "bookmakers": 16,
+   "home_price": 3.21,
+   "draw_price": 4.075,
+   "away_price": 1.99,
+   "total_line": 3.5,
+   "total_bookmakers": 9,
+   "over_price": 1.81,
+   "under_price": 1.95,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.33,
+     "under_price": 3.36
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 9,
+     "over_price": 1.81,
+     "under_price": 1.95
+    }
+   ]
+  },
+  {
+   "source_id": "2bb8b77c5e15112a74bf8a2efc0fece8",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "Como",
+   "away": "Paris Saint Germain",
+   "bookmakers": 16,
+   "home_price": 3.1,
+   "draw_price": 3.725,
+   "away_price": 2.145,
+   "total_line": 3.5,
+   "total_bookmakers": 7,
+   "over_price": 2.27,
+   "under_price": 1.61,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.52,
+     "under_price": 2.56
+    },
+    {
+     "line": 3.0,
+     "bookmakers": 2,
+     "over_price": 1.795,
+     "under_price": 2.0
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 7,
+     "over_price": 2.27,
+     "under_price": 1.61
+    }
+   ]
+  },
+  {
+   "source_id": "759499d9ae7c63ace7a96d9048c5ad90",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "RC Lens",
+   "away": "Manchester City",
+   "bookmakers": 16,
+   "home_price": 6.66,
+   "draw_price": 5.25,
+   "away_price": 1.42,
+   "total_line": 3.5,
+   "total_bookmakers": 8,
+   "over_price": 1.985,
+   "under_price": 1.76,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.38,
+     "under_price": 3.065
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.75,
+     "under_price": 2.08
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 8,
+     "over_price": 1.985,
+     "under_price": 1.76
+    }
+   ]
+  },
+  {
+   "source_id": "d9e344457caf6a19a49de3e41628d2b2",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "Viking FK",
+   "away": "PSV Eindhoven",
+   "bookmakers": 15,
+   "home_price": 2.7,
+   "draw_price": 4.1,
+   "away_price": 2.22,
+   "total_line": 3.5,
+   "total_bookmakers": 9,
+   "over_price": 1.79,
+   "under_price": 1.92,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.32,
+     "under_price": 3.415
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 9,
+     "over_price": 1.79,
+     "under_price": 1.92
+    }
+   ]
+  },
+  {
+   "source_id": "190606fc04be6c5fc8a31158159267c0",
+   "kickoff_utc": "2027-01-20T20:00:00+00:00",
+   "home": "RB Leipzig",
+   "away": "Shakhtar Donetsk",
+   "bookmakers": 16,
+   "home_price": 1.52,
+   "draw_price": 4.675,
+   "away_price": 5.325,
+   "total_line": 3.5,
+   "total_bookmakers": 8,
+   "over_price": 1.975,
+   "under_price": 1.785,
+   "totals": [
+    {
+     "line": 2.5,
+     "bookmakers": 2,
+     "over_price": 1.39,
+     "under_price": 3.015
+    },
+    {
+     "line": 3.25,
+     "bookmakers": 1,
+     "over_price": 1.77,
+     "under_price": 2.05
+    },
+    {
+     "line": 3.5,
+     "bookmakers": 8,
+     "over_price": 1.975,
+     "under_price": 1.785
+    }
+   ]
+  }
+ ]
+}
